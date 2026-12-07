@@ -1,4 +1,4 @@
-# Antigravity Hyperboot (AgyBoot) 使用与定制手册
+# 反重力动画启动器 (AgyBoot) 使用与定制手册
 
 > **项目定位**：专为 **Google Antigravity** 打造的轻量化、零侵入启动动画与 Windows DWM 实时窗口无缝交接启动器。  
 > 如需客户端三栏立绘与毛玻璃界面美化，请配合独立的 **`agy-themer`** 插件使用。

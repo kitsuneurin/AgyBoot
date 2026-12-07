@@ -1,4 +1,4 @@
-# Antigravity Hyperboot (AgyBoot)
+# 反重力动画启动器 (AgyBoot)
 
 专为 **Google Antigravity** 打造的沉浸式启动动画引导器与 **Windows DWM 实时窗口无缝交接**系统。
 
@@ -98,7 +98,7 @@ AgyBoot/
 * **灵感参考**：本项目在 DWM 启动过渡与引导设计思路上参考了 [yushua0808-cpu/dragon-codex-boot](https://github.com/yushua0808-cpu/dragon-codex-boot)，在此向原作者表示感谢！
 * **项目贡献者**：
   * **[@kitsuneurin](https://github.com/kitsuneurin)** — 项目发起人、核心创意、体验设计与方向主导
-  * **Jimina (叽米奈 · Gemini / Antigravity AI Companion)** — 代码实现、架构重构与开源工程维护
+  * **Gemini** — 代码实现、架构重构与开源工程维护
 
 ---
 
