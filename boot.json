@@ -1,0 +1,37 @@
+{
+  "DisplayName": "Antigravity Hyperboot",
+  "VideoPath": "media/startup.mp4",
+  "TargetAppPath": "",
+  "ProcessNames": [
+    "Antigravity"
+  ],
+  "HoldAt": 7.0,
+  "TransitionStart": 7.5,
+  "TransitionEnd": 9.5,
+  "MaxWaitSeconds": 15.0,
+  "Volume": 0.8,
+  "WindowMode": "Centered",
+  "PlayerWidth": 2100,
+  "PlayerHeight": 1350,
+  "StretchMode": "UniformToFill",
+  "AdaptToAppBounds": true,
+  "MatchClientToPlayer": false,
+  "AutoIntegrateShortcuts": false,
+  "HotStartAction": "Full",
+  "ScreenFrames": [
+    {
+      "Time": 7.5,
+      "X": 0.15,
+      "Y": 0.15,
+      "Width": 0.7,
+      "Height": 0.7
+    },
+    {
+      "Time": 9.5,
+      "X": 0.0,
+      "Y": 0.0,
+      "Width": 1.0,
+      "Height": 1.0
+    }
+  ]
+}

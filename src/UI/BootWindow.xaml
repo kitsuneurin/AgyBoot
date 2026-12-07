@@ -1,0 +1,94 @@
+<Window x:Class="AgyBoot.UI.BootWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Antigravity Hyperboot"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        Background="#08080C"
+        Focusable="True"
+        RenderOptions.BitmapScalingMode="HighQuality"
+        TextOptions.TextFormattingMode="Display">
+    <Border BorderBrush="#334466" BorderThickness="1" ClipToBounds="True">
+        <Grid ClipToBounds="True">
+            <!-- 视频主呈现层 (等比居中裁切填满，左右多余边缘自然裁去，画面无拉伸变形) -->
+            <MediaElement x:Name="MediaView"
+                          LoadedBehavior="Manual"
+                          UnloadedBehavior="Manual"
+                          Stretch="UniformToFill"
+                          ScrubbingEnabled="True"
+                          HorizontalAlignment="Center"
+                          VerticalAlignment="Center"
+                          RenderOptions.BitmapScalingMode="HighQuality"/>
+
+            <!-- 状态提示信息 (挂起等待时显示) -->
+            <Border x:Name="StatusContainer"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Bottom"
+                    Margin="0,0,0,40"
+                    Background="#D0101018"
+                    CornerRadius="8"
+                    Padding="16,8,16,8"
+                    Visibility="Collapsed">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="StatusLabel"
+                               Text="Antigravity 正在连接核心… [按 Esc 跳过 | M 静音]"
+                               FontSize="14"
+                               FontFamily="Microsoft YaHei UI, Segoe UI"
+                               Foreground="#7C9CFF"/>
+                </StackPanel>
+            </Border>
+
+            <!-- 左上角静音指示按钮 (按 M 或点击切换) -->
+            <Button x:Name="MuteBtn"
+                    Content="🔊 M"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Top"
+                    Margin="18"
+                    Padding="10,4,10,4"
+                    FontSize="12"
+                    FontFamily="Microsoft YaHei UI, Segoe UI"
+                    Foreground="#CCCCCC"
+                    Background="#22000000"
+                    BorderBrush="#33FFFFFF"
+                    BorderThickness="1"
+                    Opacity="0.45"
+                    Cursor="Hand"
+                    Click="MuteBtn_Click"
+                    MouseEnter="MuteBtn_MouseEnter"
+                    MouseLeave="MuteBtn_MouseLeave">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="6"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+            <!-- 右上角跳过按钮 -->
+            <Button x:Name="SkipBtn"
+                    Content="跳过  Esc"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    Margin="18"
+                    Padding="12,5,12,5"
+                    FontSize="12"
+                    FontFamily="Microsoft YaHei UI, Segoe UI"
+                    Foreground="#DDDDDD"
+                    Background="#33FFFFFF"
+                    BorderBrush="#22FFFFFF"
+                    BorderThickness="1"
+                    Opacity="0.45"
+                    Cursor="Hand"
+                    Click="SkipBtn_Click"
+                    MouseEnter="SkipBtn_MouseEnter"
+                    MouseLeave="SkipBtn_MouseLeave">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="6"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </Grid>
+    </Border>
+</Window>
