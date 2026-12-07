@@ -1,9 +1,11 @@
 # 反重力动画启动器 (AgyBoot)
 
+**简体中文** | [English](README.en.md)
+
 专为 **Google Antigravity** 打造的沉浸式启动动画引导器与 **Windows DWM 实时窗口无缝交接**系统。
 
 > 📖 **完整使用与定制手册**：请参阅 [USAGE.md](USAGE.md)（含动画关键帧配置、热启动策略、快捷方式接管与 CLI 参数说明）。  
-> 🎨 **客户端立绘与毛玻璃美化**：界面美化已拆分为独立项目 **`agy-themer`** 插件；AgyBoot 在拉起 Antigravity 时会保留并自动附加 `--remote-debugging-port=0` 调试端口参数，可与 `agy-themer` 无缝配合。
+> 🎨 **客户端立绘与毛玻璃美化**：界面美化已拆分为独立项目 [**`agy-themer`**](https://github.com/kitsuneurin/agy-themer) 插件；AgyBoot 在拉起 Antigravity 时会保留并自动附加 `--remote-debugging-port=0` 调试端口参数，可与 `agy-themer` 无缝配合。
 
 ---
 
